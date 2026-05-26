@@ -1,0 +1,6 @@
+{
+  "name": "Khmer Video Maker",
+  "description": "An interactive, feature-rich storyboarding and video design workspace styled in full Khmer localization with cinematic transitions, text layering, dynamic progress timeline, and SQLite project saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
